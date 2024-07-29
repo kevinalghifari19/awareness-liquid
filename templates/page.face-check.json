@@ -1,0 +1,14 @@
+{
+  "sections": {
+    "main": {
+      "type": "faceseek-widget",
+      "settings": {
+        "heading": "The fake profile in your inbox",
+        "widget": "ai"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
